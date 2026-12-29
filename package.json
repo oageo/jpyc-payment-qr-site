@@ -8,15 +8,15 @@
 		"lint:fix": "biome check --write src/js/ eleventy.config.js && prettier --write src/js/ eleventy.config.js"
 	},
 	"dependencies": {
-		"@11ty/eleventy": "^3.1.6",
+		"@11ty/eleventy": "^3.2.0",
 		"bulma": "^1.0.4",
 		"eleventy-plugin-purgecss": "^0.6.0",
 		"esbuild": "^0.27.7",
-		"jpyc-payment-qr": "^2.1.0",
+		"jpyc-payment-qr": "^2.2.0",
 		"qrcode": "^1.5.4"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.5.15",
-		"prettier": "^3.9.9"
+		"@biomejs/biome": "^2.6.12",
+		"prettier": "^3.10.3"
 	}
 }
